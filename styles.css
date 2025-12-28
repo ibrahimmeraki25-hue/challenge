@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #2a2a2a;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.card-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #4a4a4a;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.top-section {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #4a4a4a;
+    transition: all 0.3s ease;
+}
+
+.title {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+    transition: all 0.3s ease;
+}
+
+.bottom-section {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    background-color: #ff1493;
+    transition: all 0.3s ease;
+    padding: 0 20px;
+}
+
+.description {
+    color: white;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    transition: all 0.3s ease;
+}
+
+.read-more-btn {
+    background-color: white;
+    color: #ff1493;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 20px 0;
+    transition: all 0.3s ease;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.read-more-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover Effects */
+.card:hover .top-section {
+    background-color: white;
+}
+
+.card:hover .title {
+    color: #ff1493;
+}
+
+.card:hover .bottom-section {
+    max-height: 500px;
+    opacity: 1;
+    padding: 30px 20px 20px 20px;
+}
+
+.card:hover .description {
+    padding: 0;
+}
+
